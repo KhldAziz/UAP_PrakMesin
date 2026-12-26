@@ -1,0 +1,9 @@
+[project]
+name = "neuroscan-ai"
+version = "0.1.0"
+requires-python = ">=3.10,<3.14"
+dependencies = ["tensorflow>=2.16", "streamlit>=1.40", "numpy", "pandas", "matplotlib", "pillow",
+                "scikit-learn", "joblib", "kagglehub", "jupyter", "ipykernel"]
+
+[tool.pdm]
+distribution = false

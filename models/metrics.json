@@ -1,0 +1,14 @@
+{
+  "Custom CNN": {
+    "accuracy": 0.758125,
+    "macro_f1": 0.7413676024559677
+  },
+  "MobileNetV2": {
+    "accuracy": 0.863125,
+    "macro_f1": 0.8597074991779587
+  },
+  "Ensemble": {
+    "accuracy": 0.835625,
+    "macro_f1": 0.828050207170495
+  }
+}
