@@ -174,7 +174,7 @@ Aplikasi terbuka di `http://localhost:8501`.
 ---
 
 ## 🌐 Live Demo
-[ISI: link Streamlit Community Cloud]
+https://neuroscan-ai-health.streamlit.app/
 
 ---
 
