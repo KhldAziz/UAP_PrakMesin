@@ -54,7 +54,7 @@ MRI banyak dipakai untuk memeriksa kelainan pada otak, tetapi membaca hasilnya b
 | Sumber | [Kaggle: masoudnickparvar](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) |
 | Jumlah kelas | 4 |
 | Data test | 1.600 gambar (400 per kelas) |
-| Total data dipakai | [ISI: angka "Total dipakai" dari notebook] |
+| Total data dipakai | 7.029 gambar (train 4.614, validation 815, test 1.600) |
 | Ukuran input model | 224 × 224 × 3 |
 
 ![Distribusi kelas](reports/distribusi_kelas.png)
@@ -169,12 +169,13 @@ pdm run streamlit run app.py
 
 Aplikasi terbuka di `http://localhost:8501`.
 
-**Melatih ulang (opsional):** buka `notebooks/training.ipynb` dan jalankan semua cell. Dataset diletakkan di folder `data/` (berisi `Training/` dan `Testing/`).
+**Melatih ulang (opsional):** buka `notebooks/training.ipynb` dan jalankan semua cell. Dataset diunduh otomatis dari Kaggle lewat `kagglehub`.
 
 ---
 
 ## 🌐 Live Demo
-[ISI: link Streamlit Community Cloud]
+
+🚀 **[Buka NeuroScan AI](https://neuroscan-ai-health.streamlit.app/)**
 
 ---
 
